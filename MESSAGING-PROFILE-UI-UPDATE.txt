@@ -1,0 +1,14 @@
+IKS Portal UI update
+
+Changes in public/app.js:
+- Search profile cards now open a dedicated public profile page with profile details and public HabitUp activity.
+- Message actions open a dedicated full-screen conversation view.
+- Conversations use incoming/outgoing floating chat bubbles, a contact header, and an inline photo attachment/view (no separate photo tab/window).
+- Messages inbox is a full-screen page without the dashboard navigation overlay.
+- Gemini AI opens as a full-screen chat page.
+- Own profile details are displayed beside the profile photo.
+- After semester save, the action changes to “Change semester”; selecting it allows the semester to be edited and saved again.
+
+The public profile view uses the existing GET /api/habitup/profiles/:id endpoint. No database migration is required.
+
+Note: Photo-credit/source attributions required by third-party image licences on the public IKS homepage have been retained. Shared chat photos now display inline instead of opening a separate source/destination tab.

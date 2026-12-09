@@ -1,0 +1,11 @@
+ACCOUNT ACCESS AND PASSWORD RECOVERY UPDATE
+
+- New self-registration is limited to Student and Faculty accounts.
+- Guest, HOD and Admin remain available only in the sign-in role list; privileged accounts are not self-created.
+- Student registration requires a valid roll number.
+- Faculty registration requires a department.
+- Forgot password is displayed as a simple text link, not a filled button.
+- Password recovery uses the registered 10-digit mobile number plus student roll number and a new password. No SMS or OTP is requested.
+- The frontend no longer references a missing OTP field; the reset request validates the mobile number, roll number and new password before sending it.
+
+Security note: mobile number plus roll number is not independent identity verification. Anyone who knows both may be able to reset the account password.
